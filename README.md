@@ -4,10 +4,6 @@ An interactive look at how exit velocity, launch angle, and spray direction rela
 
 The site runs in the browser using saved predictions. It needs no Python server or database. Player contact loads in compressed groups when a hitter is selected.
 
-## Run locally
-
-From this directory, run `python -m http.server 8000`, then open `http://localhost:8000`. Opening `index.html` directly will not load the data files.
-
 ## Data and evaluation
 
 MLB regular-season Statcast contact from 2023–2026. Base models were fitted on 2023–2024, sigmoid calibration was fitted on 2025, and the final comparison used 2026. Raw 3D is the default. Adding spray direction reduced 2026 Brier score from .1343 to .1081 and contact-value RMSE from .4306 to .3691.
